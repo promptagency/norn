@@ -4,6 +4,8 @@ Notable changes to Norn. The format follows [Keep a Changelog](https://keepachan
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-06
+
 ### Changed
 
 - **New footer signature.** The footer now reads "Norn är ett experiment från Prompt Agency." with a link to Prompt Agency's other free tools, the same signature as in Prompt Agency's other tools. "Ingen support, ingen garanti" moved to a line of its own.
@@ -102,7 +104,8 @@ The first tagged version. Norn has been live at nornor.app since 2026-10-21; thi
 - **Works offline** after the first forecast.
 - **The version in the footer.**
 
-[Unreleased]: https://github.com/promptagency/norn/compare/v0.2.1...HEAD
+[Unreleased]: https://github.com/promptagency/norn/compare/v0.2.2...HEAD
+[0.2.2]: https://github.com/promptagency/norn/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/promptagency/norn/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/promptagency/norn/compare/v0.1.7...v0.2.0
 [0.1.7]: https://github.com/promptagency/norn/compare/v0.1.6...v0.1.7
