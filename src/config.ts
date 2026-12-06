@@ -2,8 +2,13 @@
 
 export const PRODUCT_NAME = "Norn";
 export const PRODUCT_URL = "https://nornor.app";
-/** Linked wherever the interface names Prompt Agency (header tag and footer). */
-export const AGENCY_URL = "https://promptagency.se";
+/**
+ * Linked wherever the interface names Prompt Agency (header tag and footer), and Prompt Agency's other free tools
+ * (footer). The UTM tags let Prompt Agency's Plausible see visits from Norn, since Norn sends no referrer.
+ * The signature is shared by all the free tools: promptagency-se, PLAN.md item 13.
+ */
+export const AGENCY_URL = "https://promptagency.se/?utm_source=norn&utm_medium=verktyg";
+export const TOOLS_URL = "https://promptagency.se/verktyg?utm_source=norn&utm_medium=verktyg";
 
 // amine40's fp16 ONNX exports, pinned by revision and checksum. scripts/fetch-model.mjs fetches them at
 // build time and splits them into chunks in public/model/; the browser only ever asks our own origin.

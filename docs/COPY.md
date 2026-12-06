@@ -229,7 +229,9 @@ Utkast. Ändras när skärmskisserna är godkända.
 | mobil.desktop | Norn behöver en större skärm, och modellen är {mb} MB. Dina filer finns troligen på datorn också. Gå till {adress} där, så kan du börja direkt. Det finns exempel med riktiga siffror om du vill prova utan egna. |
 | mobil.link | Kopiera länken |
 | mobil.link.done | Länken är kopierad |
-| footer.experiment | Norn är ett experiment från Prompt Agency. Ingen support, ingen garanti. Din data lämnar aldrig datorn. |
+| footer.experiment | Norn är ett experiment från Prompt Agency. |
+| footer.tools | Fler gratisverktyg |
+| footer.disclaimer | Ingen support, ingen garanti. Din data lämnar aldrig datorn. |
 | footer.credits | Prognoserna görs av Timestral från Mistral AI, i webbläsaren tack vare amine40:s ONNX-export. Exempeldata från SCB, eSett och Wikimedia. |
 | footer.version | Version {version} |
 | om.link | Så fungerar Norn |

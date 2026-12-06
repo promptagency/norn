@@ -4,6 +4,10 @@ Notable changes to Norn. The format follows [Keep a Changelog](https://keepachan
 
 ## [Unreleased]
 
+### Changed
+
+- **New footer signature.** The footer now reads "Norn är ett experiment från Prompt Agency." with a link to Prompt Agency's other free tools, the same signature as in Prompt Agency's other tools. "Ingen support, ingen garanti" moved to a line of its own.
+
 ## [0.2.1] - 2026-11-12
 
 ### Changed

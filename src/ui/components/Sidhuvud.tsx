@@ -1,4 +1,4 @@
-import { AGENCY_URL } from "../../config.ts";
+import { AGENCY_URL, TOOLS_URL } from "../../config.ts";
 import { version } from "../../../package.json";
 import { COPY, t } from "../copy.ts";
 import type { SidfotProps, SidhuvudProps } from "./types.ts";
@@ -41,7 +41,14 @@ export function Sidfot({ children, utanOm, tillagg }: SidfotProps) {
   return (
     <footer className="n-sidfot">
       <div className="n-sidfot__inre">
-        <p>{withAgencyLink(COPY["footer.experiment"])}</p>
+        <p>
+          {withAgencyLink(COPY["footer.experiment"])}{" "}
+          <a className="n-textlank" href={TOOLS_URL} target="_blank" rel="noopener">
+            {COPY["footer.tools"]}
+            <span className="n-dold"> ({COPY["link.newtab"]})</span>
+          </a>
+        </p>
+        <p>{COPY["footer.disclaimer"]}</p>
         <p>{children ?? COPY["footer.credits"]}</p>
         {!utanOm && (
           <p className="n-sidfot__lankar">
